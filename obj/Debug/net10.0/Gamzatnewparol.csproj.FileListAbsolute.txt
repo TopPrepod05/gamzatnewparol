@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Gamzatnewparol\bin\Debug\net10.0\Gamzatnewparol.exe
+C:\Users\User\Desktop\Gamzatnewparol\bin\Debug\net10.0\Gamzatnewparol.deps.json
+C:\Users\User\Desktop\Gamzatnewparol\bin\Debug\net10.0\Gamzatnewparol.runtimeconfig.json
+C:\Users\User\Desktop\Gamzatnewparol\bin\Debug\net10.0\Gamzatnewparol.dll
+C:\Users\User\Desktop\Gamzatnewparol\bin\Debug\net10.0\Gamzatnewparol.pdb
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.AssemblyInfo.cs
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.sourcelink.json
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.dll
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\refint\Gamzatnewparol.dll
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.pdb
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\Gamzatnewparol.genruntimeconfig.cache
+C:\Users\User\Desktop\Gamzatnewparol\obj\Debug\net10.0\ref\Gamzatnewparol.dll
